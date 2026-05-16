@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forhad Ahsan — Software Engineer</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-name">
+            <span style="animation-delay:0.1s">F</span><span style="animation-delay:0.12s">o</span><span style="animation-delay:0.14s">r</span><span style="animation-delay:0.16s">h</span><span style="animation-delay:0.18s">a</span><span style="animation-delay:0.2s">d</span>&nbsp;<span style="animation-delay:0.25s">A</span><span style="animation-delay:0.27s">h</span><span style="animation-delay:0.29s">s</span><span style="animation-delay:0.31s">a</span><span style="animation-delay:0.33s">n</span>
+        </div>
+        <div class="preloader-bar">
+            <div class="preloader-bar-fill"></div>
+        </div>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+            <i data-lucide="x" style="width:20px;height:20px;"></i>
+        </button>
+        <ul class="mobile-menu-links">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">FA<span class="accent-dot">.</span></a>
+            <button class="navbar-toggler d-lg-none" type="button" id="menuToggle" aria-label="Toggle menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">
+                        <span class="nav-indicator d-none d-inline-block"></span>Contact
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        Available for opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="line"><span>Forhad</span></span>
+                        <span class="line"><span>Ahsan<span class="italic">.</span></span></span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Software engineer crafting elegant, high-performance digital experiences. I turn complex problems into clean, intuitive solutions.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary-custom">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-down-right" style="width:16px;height:16px;position:relative;z-index:1;"></i>
+                        </a>
+                        <a href="#contact" class="btn-outline-custom">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">forhad@dev:~</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line"><span class="terminal-prompt">const</span> <span class="terminal-key">developer</span> = {</div>
+                            <div class="terminal-line">&nbsp;&nbsp;name: <span class="terminal-string">"Forhad Ahsan"</span>,</div>
+                            <div class="terminal-line">&nbsp;&nbsp;role: <span class="terminal-string">"Software Engineer"</span>,</div>
+                            <div class="terminal-line">&nbsp;&nbsp;passion: <span class="terminal-string">"Building things"</span>,</div>
+                            <div class="terminal-line">&nbsp;&nbsp;coffee: <span class="terminal-string">Infinity</span>,</div>
+                            <div class="terminal-line">&nbsp;&nbsp;status: <span class="terminal-string">"Always learning"</span></div>
+                            <div class="terminal-line">};<span class="terminal-cursor"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 reveal">
+                    <div class="about-image-wrapper">
+                        <img src="https://picsum.photos/seed/forhad-portrait/600/750.jpg" alt="Forhad Ahsan" class="about-image">
+                        <div class="about-image-frame"></div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="reveal">
+                        <div class="section-label">About Me</div>
+                        <h2 class="section-title">Engineering software<br>with purpose & precision</h2>
+                    </div>
+                    <p class="section-desc reveal reveal-delay-1">
+                        I'm a passionate software engineer with a deep love for creating digital products that make a difference. With a strong foundation in both front-end and back-end technologies, I build scalable, maintainable, and user-centric applications.
+                    </p>
+                    <p class="section-desc reveal reveal-delay-2" style="margin-top: 16px;">
+                        My approach combines clean code architecture with thoughtful design thinking. I believe the best software feels invisible — it just works, beautifully and reliably, every single time.
+                    </p>
+                    <div class="about-stats reveal reveal-delay-3">
+                        <div>
+                            <div class="stat-number" data-count="3">0</div>
+                            <div class="stat-label">Years Exp.</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-count="25">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div>
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section section-padding" id="skills">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-label justify-content-center reveal">What I Do</div>
+                <h2 class="section-title reveal reveal-delay-1">Technical Expertise</h2>
+                <p class="section-desc mx-auto reveal reveal-delay-2">Specialized in modern web technologies with a focus on performance, scalability, and exceptional user experience.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="layout" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>Frontend Development</h4>
+                        <p>Building responsive, interactive interfaces with modern frameworks and pixel-perfect attention to detail.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="server" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>Backend Development</h4>
+                        <p>Designing robust server-side architectures, RESTful APIs, and handling complex business logic with ease.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag">REST API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="database" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>Database & DevOps</h4>
+                        <p>Managing data layers, optimizing queries, and setting up CI/CD pipelines for seamless deployment workflows.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="smartphone" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>Mobile Development</h4>
+                        <p>Cross-platform mobile applications that feel native, with smooth animations and offline-first capabilities.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React Native</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Expo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="figma" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>UI/UX Design</h4>
+                        <p>Translating complex requirements into intuitive designs using modern tools and user-centered methodologies.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i data-lucide="brain" style="width:22px;height:22px;"></i>
+                        </div>
+                        <h4>Problem Solving</h4>
+                        <p>Algorithmic thinking, data structures, and systematic approach to breaking down and solving complex challenges.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Algorithms</span>
+                            <span class="skill-tag">DSA</span>
+                            <span class="skill-tag">System Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section-padding" id="projects">
+        <div class="container">
+            <div class="mb-5">
+                <div class="section-label reveal">Selected Work</div>
+                <h2 class="section-title reveal reveal-delay-1">Featured Projects</h2>
+                <p class="section-desc reveal reveal-delay-2">A curated selection of projects that showcase my skills and passion for building exceptional digital products.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6 reveal reveal-delay-1">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://picsum.photos/seed/ecommerce-dash/800/500.jpg" alt="E-Commerce Platform" class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-number">01</div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Full Stack Application</div>
+                            <h3 class="project-title">E-Commerce Platform</h3>
+                            <p class="project-desc">A complete e-commerce solution with real-time inventory management, payment processing, and an admin dashboard.</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                                <span>Stripe</span>
+                                <span>Redux</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i data-lucide="github" style="width:14px;height:14px;"></i>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal reveal-delay-2">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://picsum.photos/seed/task-manager-app/800/500.jpg" alt="Task Management App" class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-number">02</div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Productivity Tool</div>
+                            <h3 class="project-title">Task Management App</h3>
+                            <p class="project-desc">A collaborative task management tool with real-time updates, drag-and-drop boards, and team workspace features.</p>
+                            <div class="project-tech">
+                                <span>Vue.js</span>
+                                <span>Express</span>
+                                <span>PostgreSQL</span>
+                                <span>Socket.io</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i data-lucide="github" style="width:14px;height:14px;"></i>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal reveal-delay-1">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://picsum.photos/seed/ai-chatbot-ui/800/500.jpg" alt="AI Chat Application" class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-number">03</div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">AI Integration</div>
+                            <h3 class="project-title">AI Chat Application</h3>
+                            <p class="project-desc">An intelligent chatbot interface powered by OpenAI, featuring conversation history, markdown rendering, and code highlighting.</p>
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>OpenAI API</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i data-lucide="github" style="width:14px;height:14px;"></i>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal reveal-delay-2">
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="https://picsum.photos/seed/fitness-tracker-mobile/800/500.jpg" alt="Fitness Tracker" class="project-image">
+                            <div class="project-overlay"></div>
+                            <div class="project-number">04</div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Mobile App</div>
+                            <h3 class="project-title">Fitness Tracker</h3>
+                            <p class="project-desc">A cross-platform mobile app for tracking workouts, nutrition, and health metrics with beautiful data visualizations.</p>
+                            <div class="project-tech">
+                                <span>React Native</span>
+                                <span>Expo</span>
+                                <span>Firebase</span>
+                                <span>Chart.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i data-lucide="external-link" style="width:14px;height:14px;"></i>
+                                    Live Demo
+                                </a>
+                                <a href="#" class="project-link">
+                                    <i data-lucide="github" style="width:14px;height:14px;"></i>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section section-padding">
+        <div class="quote-glow"></div>
+        <div class="container text-center">
+            <div class="reveal">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">Code is not just about solving problems — it's about crafting experiences that resonate with people.</p>
+                <p class="quote-author">— Forhad Ahsan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section section-padding" id="experience">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <div class="section-label reveal">Journey</div>
+                    <h2 class="section-title reveal reveal-delay-1">Work Experience</h2>
+                    <p class="section-desc reveal reveal-delay-2">A timeline of my professional growth, contributions, and the impact I've made along the way.</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 — Present</div>
+                            <h4 class="timeline-role">Senior Software Engineer</h4>
+                            <p class="timeline-company">TechVision Solutions</p>
+                            <p class="timeline-desc">Leading the frontend architecture for a SaaS platform serving 10K+ users. Implemented micro-frontend patterns, reducing build times by 60% and improving team productivity.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2022 — 2023</div>
+                            <h4 class="timeline-role">Full Stack Developer</h4>
+                            <p class="timeline-company">DigitalCraft Agency</p>
+                            <p class="timeline-desc">Built 15+ client projects from concept to deployment. Specialized in React ecosystems and Node.js backends. Mentored junior developers and established coding standards.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 — 2022</div>
+                            <h4 class="timeline-role">Junior Software Engineer</h4>
+                            <p class="timeline-company">StartUp Hub</p>
+                            <p class="timeline-desc">Developed features for an early-stage fintech product. Gained hands-on experience with agile methodologies, code reviews, and rapid prototyping in a fast-paced environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-label justify-content-center reveal">Let's Connect</div>
+                <h2 class="section-title reveal reveal-delay-1">Get In Touch</h2>
+                <p class="section-desc mx-auto reveal reveal-delay-2">Have a project in mind or just want to chat? I'm always open to discussing new opportunities and ideas.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-7 reveal reveal-delay-1">
+                    <div class="contact-card">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="text" class="form-input" placeholder="Your Name" required id="nameInput">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating-custom">
+                                        <input type="email" class="form-input" placeholder="Your Email" required id="emailInput">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-floating-custom">
+                                <input type="text" class="form-input" placeholder="Subject" id="subjectInput">
+                            </div>
+                            <div class="form-floating-custom">
+                                <textarea class="form-input" placeholder="Your Message" rows="4" required id="messageInput"></textarea>
+                            </div>
+                            <button type="submit" class="form-submit">
+                                <span>Send Message</span>
+                                <i data-lucide="send" style="width:16px;height:16px;position:relative;z-index:1;"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4 reveal reveal-delay-2">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i data-lucide="mail" style="width:20px;height:20px;"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-label">Email</div>
+                            <div class="contact-info-value"><a href="mailto:forhad@example.com">forhad@example.com</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i data-lucide="phone" style="width:20px;height:20px;"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-label">Phone</div>
+                            <div class="contact-info-value"><a href="tel:+8801XXXXXXXXX">+880 1XXX-XXXXXX</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i data-lucide="map-pin" style="width:20px;height:20px;"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-label">Location</div>
+                            <div class="contact-info-value">Dhaka, Bangladesh</div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i data-lucide="github" style="width:18px;height:18px;"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i data-lucide="linkedin" style="width:18px;height:18px;"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i data-lucide="twitter" style="width:18px;height:18px;"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Dribbble">
+                            <i data-lucide="dribbble" style="width:18px;height:18px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <p class="footer-text mb-0">© 2025 Forhad Ahsan. Crafted with <span class="heart">♥</span> and clean code.</p>
+                <p class="footer-text mb-0">Designed & Developed by FA<span style="color:var(--accent);">.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-notification" id="toast">
+        <span class="toast-icon"><i data-lucide="check-circle" style="width:18px;height:18px;"></i></span>
+        <span id="toastMessage">Message sent successfully!</span>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // ==================== PRELOADER ====================
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+            }, 2200);
+        });
+
+        // ==================== CUSTOM CURSOR ====================
+        const dot = document.getElementById('cursorDot');
+        const ring = document.getElementById('cursorRing');
+        let mouseX = 0, mouseY = 0;
+        let ringX = 0, ringY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            dot.style.left = mouseX - 4 + 'px';
+            dot.style.top = mouseY - 4 + 'px';
+        });
+
+        function animateRing() {
+            ringX += (mouseX - ringX) * 0.15;
+            ringY += (mouseY - ringY) * 0.15;
+            ring.style.left = ringX - 20 + 'px';
+            ring.style.top = ringY - 20 + 'px';
+            requestAnimationFrame(animateRing);
+        }
+        animateRing();
+
+        // Cursor hover effect on interactive elements
+        const hoverElements = document.querySelectorAll('a, button, .skill-card, .project-card, .social-link, .skill-tag');
+        hoverElements.forEach(el => {
+            el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+            el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+        });
+
+        // ==================== NAVBAR SCROLL ====================
+        const navbar = document.getElementById('navbar');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            if (window.scrollY > 500) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Back to Top
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ==================== ACTIVE NAV LINK ====================
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.navbar-custom .nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ==================== MOBILE MENU ====================
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileClose = document.getElementById('mobileClose');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        mobileClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // ==================== SCROLL REVEAL ====================
+        const revealElements = document.querySelectorAll('.reveal');
+        const timelineItems = document.querySelectorAll('.timeline-item');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+        timelineItems.forEach(el => revealObserver.observe(el));
+
+        // ==================== COUNTER ANIMATION ====================
+        const statNumbers = document.querySelectorAll('.stat-number[data-count]');
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = parseInt(entry.target.getAttribute('data-count'));
+                    let count = 0;
+                    const increment = target / 40;
+                    const timer = setInterval(() => {
+                        count += increment;
+                        if (count >= target) {
+                            entry.target.textContent = target + '+';
+                            clearInterval(timer);
+                        } else {
+                            entry.target.textContent = Math.floor(count) + '+';
+                        }
+                    }, 40);
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        statNumbers.forEach(el => counterObserver.observe(el));
+
+        // ==================== CONTACT FORM ====================
+        const contactForm = document.getElementById('contactForm');
+        const toast = document.getElementById('toast');
+        const toastMessage = document.getElementById('toastMessage');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('nameInput').value.trim();
+            const email = document.getElementById('emailInput').value.trim();
+            const message = document.getElementById('messageInput').value.trim();
+
+            if (!name || !email || !message) {
+                showToast('Please fill in all required fields.', false);
+                return;
+            }
+
+            // Simulate sending
+            const btn = contactForm.querySelector('.form-submit');
+            btn.querySelector('span').textContent = 'Sending...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                showToast(`Thanks ${name}! Your message has been sent.`, true);
+                contactForm.reset();
+                btn.querySelector('span').textContent = 'Send Message';
+                btn.disabled = false;
+            }, 1500);
+        });
+
+        function showToast(msg, success) {
+            toastMessage.textContent = msg;
+            const icon = toast.querySelector('.toast-icon');
+            icon.style.color = success ? '#22c55e' : '#ef4444';
+            toast.style.borderColor = success ? 'rgba(34,197,94,0.3)' : 'rgba(239,68,68,0.3)';
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 4000);
+        }
+
+        // ==================== MAGNETIC BUTTONS (Desktop) ====================
+        if (window.innerWidth > 991) {
+            const magneticBtns = document.querySelectorAll('.btn-primary-custom, .btn-outline-custom, .form-submit');
+            magneticBtns.forEach(btn => {
+                btn.addEventListener('mousemove', (e) => {
+                    const rect = btn.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    btn.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px)`;
+                });
+                btn.addEventListener('mouseleave', () => {
+                    btn.style.transform = 'translate(0, 0)';
+                });
+            });
+        }
+    </script>
+</body>
+</html>
